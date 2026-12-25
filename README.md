@@ -46,10 +46,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown   2 mins                ███████▒░░░░░░░░░░░░░░░░░   29.14 %
-YAML       1 min                 ██████▓░░░░░░░░░░░░░░░░░░   27.03 %
-Other      1 min                 ██████▓░░░░░░░░░░░░░░░░░░   26.04 %
-JSON       1 min                 ████▒░░░░░░░░░░░░░░░░░░░░   17.79 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
